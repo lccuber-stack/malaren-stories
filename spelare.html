@@ -1,0 +1,4 @@
+<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Mälaren Stories, spelare</title><style>html,body,iframe{margin:0;width:100%;height:100%;border:0;background:#000;display:block;overflow:hidden}</style></head><body><script>
+// Visar en YouTube-spelare åt appen när den är öppnad som en fil. YouTube vill veta vilken webbplats som visar filmen, och det kan bara en riktig webbadress svara på.
+const u=decodeURIComponent(location.hash.slice(1));if(/^https:\/\/www\.youtube\.com\/embed[/?]/.test(u)){const f=document.createElement('iframe');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.src=u;document.body.append(f);}
+</script></body></html>
