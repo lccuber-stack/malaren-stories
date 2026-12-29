@@ -1,6 +1,18 @@
 {
- "version": "2.8.0",
+ "version": "2.9.0",
  "datum": "2026-12-29",
- "bytes": 25327050,
- "sha256": "ed97c09617c8de6377b5edd37e3c3c4a6cec062ec54f862a6e49ea449738733c"
+ "bytes": 16861461,
+ "sha256": "be4f7be7799332e5a9c19b0c15933e1e64f0703b05311d91bb251a3aad162c2d",
+ "kartor": [
+  {
+   "fil": "karta-vasteras.bin",
+   "bytes": 5203963,
+   "sha256": "b4fc4e5ae4cbeedc775166c964d27e2a821aa3c39b83fd9aabb2d5cf0bd5e45e"
+  },
+  {
+   "fil": "karta-allt.bin",
+   "bytes": 7720785,
+   "sha256": "431723e4e1b2e8e9eb1e010039ce9f9d48949fe3e8a1bcf7384f3ffe94792100"
+  }
+ ]
 }
