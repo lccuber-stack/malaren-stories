@@ -1,8 +1,8 @@
 {
- "version": "2.14.2",
+ "version": "2.14.3",
  "datum": "2026-12-31",
- "bytes": 17231668,
- "sha256": "343a0a08d6ac1775b8c8cc888ceecc71f45ef853215b0df87b11fcefe042d18c",
+ "bytes": 17233688,
+ "sha256": "dea4d72454c4a77e06a7a335cd7fda6ae3770284b73c14e72550f6a257c36678",
  "kartor": [
   {
    "fil": "karta-vasteras.bin",
